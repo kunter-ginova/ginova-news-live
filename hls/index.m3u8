@@ -23,6 +23,8 @@ seg_007.ts
 seg_008.ts
 #EXTINF:6.000000,
 seg_009.ts
-#EXTINF:3.520000,
+#EXTINF:6.000000,
 seg_010.ts
+#EXTINF:3.520000,
+seg_011.ts
 #EXT-X-ENDLIST

@@ -13,11 +13,11 @@ a{color:#7fb3ff}footer{color:#6b7488;font-size:.8rem;margin-top:20px}</style></h
 <p id="msg" class="sub"></p>
 <div class="card"><strong>Kaynaklar:</strong> CENC (Çin Deprem Ağları Merkezi), Şinhua, Çin Acil Durum Yönetimi Bakanlığı, The Paper, USGS ve EMSC (çapraz kontrol).
 Fotoğraflar: Şinhua (新华社) ve Legal Daily (法制日报) / The Paper. Harita: © OpenStreetMap katkıcıları (ODbL).
-Sunucu görüntüleri GiNOVA yapay zekâ üretimidir.<br><em>Pilot yayındır; fotoğraf telif izinleri henüz alınmamıştır.</em></div>
+Sunucu görüntüleri GiNOVA yapay zekâ üretimidir.<br>Jingle: <a href="https://commons.wikimedia.org/wiki/File:Malfidus_news_theme.ogg" target="_blank" rel="noopener">"Malfidus news theme"</a> — Malfidus (kamu malı, Wikimedia Commons).<br>Müzik: "News of Sorrow" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 — <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">https://creativecommons.org/licenses/by/4.0/</a><br><em>Pilot yayındır; fotoğraf telif izinleri henüz alınmamıştır.</em></div>
 <footer>GiNOVA™ Mühendislik ve İleri Teknolojiler A.Ş. · ginova.org</footer></main>
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1"></script>
 <script>
-var v=document.getElementById('v'),src='hls/index.m3u8',m=document.getElementById('msg');
+var v=document.getElementById('v'),src='hls/index.m3u8?v=2',m=document.getElementById('msg');
 if(window.Hls&&Hls.isSupported()){var h=new Hls();h.loadSource(src);h.attachMedia(v);
 h.on(Hls.Events.ERROR,function(e,d){if(d.fatal)m.textContent='Yayın yüklenemedi: '+d.type;});}
 else if(v.canPlayType('application/vnd.apple.mpegurl')){v.src=src;}
