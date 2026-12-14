@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>GiNOVA News — Canlı Yayın (Pilot)</title>
+<style>body{margin:0;background:#0b0d12;color:#e8eaf0;font-family:system-ui,Segoe UI,Arial,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:24px 16px}h1{font-size:1.5rem;margin:0 0 4px}
+.sub{color:#9aa3b5;margin:0 0 16px}.tag{display:inline-block;background:#c0392b;color:#fff;font-size:.75rem;padding:2px 8px;border-radius:3px;margin-right:8px;letter-spacing:.05em}
+video{width:100%;background:#000;border-radius:6px;aspect-ratio:16/9}
+.card{background:#141822;border-radius:6px;padding:14px 16px;margin-top:16px;font-size:.9rem;line-height:1.55;color:#b9c0cf}
+a{color:#7fb3ff}footer{color:#6b7488;font-size:.8rem;margin-top:20px}</style></head><body><main>
+<h1><span class="tag">PİLOT</span>GiNOVA News — Canlı Yayın (Pilot)</h1>
+<p class="sub">Çin / Gansu depremi — 14 Aralık 2026 — YZ sunucular: Nur Bilge &amp; Ozan Düet Ada</p>
+<video id="v" controls playsinline poster="poster.jpg"></video>
+<p id="msg" class="sub"></p>
+<div class="card"><strong>Kaynaklar:</strong> CENC (Çin Deprem Ağları Merkezi), Şinhua, Çin Acil Durum Yönetimi Bakanlığı, The Paper, USGS ve EMSC (çapraz kontrol).
+Fotoğraflar: Şinhua (新华社) ve Legal Daily (法制日报) / The Paper. Harita: © OpenStreetMap katkıcıları (ODbL).
+Sunucu görüntüleri GiNOVA yapay zekâ üretimidir.<br><em>Pilot yayındır; fotoğraf telif izinleri henüz alınmamıştır.</em></div>
+<footer>GiNOVA™ Mühendislik ve İleri Teknolojiler A.Ş. · ginova.org</footer></main>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1"></script>
+<script>
+var v=document.getElementById('v'),src='hls/index.m3u8',m=document.getElementById('msg');
+if(window.Hls&&Hls.isSupported()){var h=new Hls();h.loadSource(src);h.attachMedia(v);
+h.on(Hls.Events.ERROR,function(e,d){if(d.fatal)m.textContent='Yayın yüklenemedi: '+d.type;});}
+else if(v.canPlayType('application/vnd.apple.mpegurl')){v.src=src;}
+else{m.textContent='Bu tarayıcı HLS oynatmayı desteklemiyor.';}
+</script></body></html>
